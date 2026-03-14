@@ -9,6 +9,7 @@ import nltk
 
 nltk.download('stopwords', quiet=True)
 nltk.download('punkt', quiet=True)
+nltk.download('punkt_tab', quiet=True)
 
 log_dir = 'logs'
 os.makedirs(log_dir, exist_ok=True)
