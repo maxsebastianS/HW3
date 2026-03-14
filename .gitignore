@@ -1,16 +1,45 @@
+# Data and model artifacts
 data/
 models/
-reports/
 logs/
 dvclive/
 
-.DS_Store
+# Reports and outputs
+reports/
+*.pdf
+
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
 dist/
 build/
-.env
+*.so
+*.pyd
+.eggs/
+
+# Environments
 venv/
-.venv
+.venv/
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary scripts
+run_exp.py
+run_experiment.py
+generate_pdf.py
